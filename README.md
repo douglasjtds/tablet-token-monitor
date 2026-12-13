@@ -38,6 +38,42 @@ Early stage. The repository structure is in place and the first build log (rooti
 - **Apps installed via `adb install`**: the Play Store may no longer work on Android 4.1.
 - **Keep the stock Android, root it and strip it down**: there is no custom ROM for this x86 (Intel Atom Z2460) tablet.
 
+## Getting started
+
+> **Work in progress.** There is no code yet, so the steps below are a skeleton. This section is updated with every new step, so that anyone can run their own instance, fully independent of mine.
+
+The panel runs only on your local network: a broker on your computer reads your own Claude Code usage, and any device with a browser on the same Wi-Fi opens the dashboard. Nothing is exposed to the internet.
+
+### Prerequisites
+
+- A computer where you use Claude Code. The broker reads the local session files in `~/.claude/projects/`.
+- Node.js on that computer (minimum version to be defined with the first broker code).
+- Your computer and the display device on the same Wi-Fi network.
+
+### Hardware
+
+Any device with a web browser works as the display: an old Android tablet like the one in this repository, an old phone, or the phone you use today.
+
+A USB cable and `adb` are only needed for the initial setup of an old Android device (for example, rooting it, cleaning it up and installing a kiosk browser, as described in the [build logs](docs/)). Day to day, the device only needs Wi-Fi.
+
+### Configuration
+
+_To be documented once the broker exists._ This will list every setting you need to adjust for your own setup, such as the port the broker listens on.
+
+### Running the broker on your computer
+
+_To be documented once the broker exists._
+
+### Opening the dashboard on the device
+
+1. Find your computer's local IP address on the Wi-Fi network.
+2. On the device, open `http://<computer-ip>:<port>` in the browser, where `<port>` is the port the broker listens on (to be defined).
+3. Optionally, keep the page full screen with a kiosk browser (details will come in the build logs).
+
+### Remote access (out of scope for now)
+
+The panel is meant for the local network only. Reaching it from outside your network (for example, with Tailscale) is optional and not covered yet.
+
 ## Hardware
 
 | Item | Value |
